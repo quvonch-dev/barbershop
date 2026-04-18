@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("./business-team-5.jpg");
+  background-repeat: no-repeat;
+}
+
+
+
+
+.container {
+  display: flex;
+  margin: 150px 0px;
+  gap: 20px;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.logo {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 75px;
+  color: white;
+  margin-top: 180px;
+  font-family: fantasy;
+}
+
+.cards_1 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  width: 200px;
+  height: 230px;
+  padding: 40px 30px;
+  margin: 20px;
+}
+
+.cards_2 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  width: 200px;
+  height: 230px;
+  padding: 30px;
+  margin: 40px 0px;
+  margin: 20px;
+}
+
+.cards_3 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  width: 200px;
+  height: 230px;
+  padding: 30px;
+  margin: 40px 0px;
+  margin: 20px;
+}
+
+.cards_4 {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  width: 200px;
+  height: 230px;
+  padding: 30px;
+  margin: 40px 0px;
+  margin: 20px;
+}
